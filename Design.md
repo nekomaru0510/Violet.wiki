@@ -35,6 +35,10 @@ Violetは、組込み向けの軽量ハイパーバイザである。簡単か�
 
 ### 3.1 モジュール構成
 
+
+
+![Violet_arch_ver0 6](https://github.com/user-attachments/assets/7b3f3148-e00c-4799-921d-5abca95671e2)
+
 - arch: アーキテクチャ依存部（例: rv64）
 - container: コンテナ管理
 - driver: デバイスドライバ
@@ -43,6 +47,7 @@ Violetは、組込み向けの軽量ハイパーバイザである。簡単か�
 - library: 汎用ライブラリ
 - system: システム設定・初期化
 - utils: ユーティリティ
+
 
 依存関係
 
