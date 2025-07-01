@@ -10,8 +10,10 @@
 例) リファクタリングとバグ修正は分ける
 
 ## コミットメッセージ
+
 フォーマット：
 <Type>: #<Issue Number> <Title>
+
 e.g. feat: add logging feature. 
 
 ※ Issueとして挙がっているものは、Issue Number必須
