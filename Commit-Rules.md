@@ -15,13 +15,13 @@
 ## コミットメッセージ
 
 フォーマット：
-<Type>: #<Issue Number> <Title>
+`<Type>: #<Issue Number> <Title>`
 
 e.g. feat: add logging feature. 
 
 ※ Issueとして挙がっているものは、Issue Number必須
 
-tType一覧
+Type一覧
 ```
     feat: A new feature
     fix: A bug fix
